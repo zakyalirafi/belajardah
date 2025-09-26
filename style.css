@@ -1,0 +1,31 @@
+li{
+    display: inline;
+    background-color: aqua;
+}
+h1,span{
+    display: block;
+    color: aquamarine;
+}
+.flex{
+    display: flex;
+    background-color: blue;
+}
+.flex span{
+    background-color: brown;
+    color: aqua;
+}
+ul{
+    background-color: aquamarine;
+}
+a{
+    color: black;
+}
+a:hover{
+    color: red;
+}
+/* a:visited{
+    color: red;
+} */
+a:active{
+    color: green;
+}
